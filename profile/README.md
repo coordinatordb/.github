@@ -4,10 +4,9 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/coordinatordb/coordinatordb/releases"><img src="https://img.shields.io/github/v/release/coordinatordb/coordinatordb?color=brightgreen&display_name=tag" alt="Latest Release"></a>
   <a href="https://github.com/coordinatordb/coordinatordb/actions/workflows/release.yml"><img src="https://github.com/coordinatordb/coordinatordb/actions/workflows/release.yml/badge.svg" alt="Release Workflow"></a>
+  <a href="https://github.com/coordinatordb/coordinatordb/releases"><img src="https://img.shields.io/github/v/release/coordinatordb/coordinatordb?color=brightgreen&display_name=tag" alt="Latest Release"></a>
   <a href="https://coordinatordb.com/docs"><img src="https://img.shields.io/badge/docs-coordinatordb.com-blue" alt="Documentation"></a>
-  <a href="https://coordinatordb.com"><img src="https://img.shields.io/badge/website-coordinatordb.com-black" alt="Website"></a>
 </p>
 
 ## About CoordinatorDB
