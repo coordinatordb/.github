@@ -6,9 +6,9 @@
   </picture>
 </p>
 
-<p align="center">
-  <b>High-performance columnar SQL database for trillions of rows — one single file, minimal RAM, server or embedded</b>
-</p>
+<h3 align="center">
+  High-performance columnar SQL database for trillions of rows — one single file, minimal RAM, server or embedded
+</h3>
 
 <p align="center">
   <a href="https://github.com/coordinatordb/coordinatordb/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/coordinatordb/coordinatordb/release.yml?style=flat-square&label=build" alt="Build Status"></a>
