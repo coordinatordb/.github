@@ -7,13 +7,13 @@
 </p>
 
 <h3 align="center">
-  High-performance columnar SQL database for trillions of rows — one single file, minimal RAM, server or embedded
+  High-performance columnar SQL database for trillions of rows — one single file, minimal RAM
 </h3>
 
 <p align="center">
   <a href="https://github.com/coordinatordb/coordinatordb/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/coordinatordb/coordinatordb/release.yml?style=flat-square&label=build" alt="Build Status"></a>
   <a href="https://coordinatordb.com"><img src="https://img.shields.io/badge/docs-coordinatordb.com-0A66C2?style=flat-square" alt="Documentation"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Elastic%202.0-0A66C2?style=flat-square" alt="Elastic License 2.0"></a>
+  <a href="https://github.com/coordinatordb/coordinatordb/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Elastic%202.0-0A66C2?style=flat-square" alt="Elastic License 2.0"></a>
   <a href="https://github.com/coordinatordb/coordinatordb/releases"><img src="https://img.shields.io/github/v/release/coordinatordb/coordinatordb?style=flat-square&display_name=tag" alt="Latest Release"></a>
 </p>
 
@@ -21,7 +21,7 @@
 
 **CoordinatorDB** is a **high-performance columnar SQL database** written in Rust, engineered to store and query **trillions of records** with sub-millisecond lookups and minimal RAM on modest hardware.
 
-The entire database ships as **one executable file (`coordinator-db`)** — bundling the SQL engine, server, [native TCP](https://coordinatordb.com/docs/server/protocol) and [HTTP](https://coordinatordb.com/docs/server/http-api) APIs, [interactive CLI](https://coordinatordb.com/docs/clients/cli/overview), built-in [Browser Playground](https://coordinatordb.com/docs/server/playground), and offline [backup & PITR](https://coordinatordb.com/docs/operations/storage/backup-and-restore) tools. You can also [embed the same engine directly inside your application](https://coordinatordb.com/docs/clients/rust) with zero network overhead.
+The entire database ships as **one executable file (`coordinator-db`)** — bundling the SQL engine, server, [native TCP](https://coordinatordb.com/docs/server/protocol) and [HTTP](https://coordinatordb.com/docs/server/http-api) APIs, [interactive CLI](https://coordinatordb.com/docs/clients/cli/overview), built-in [Browser Playground](https://coordinatordb.com/docs/server/playground), and offline [backup & PITR](https://coordinatordb.com/docs/operations/storage/backup-and-restore) tools.
 
 ## Benchmarks
 
@@ -53,7 +53,7 @@ Source code and runner for the benchmark [here](https://github.com/coordinatordb
 ## Highlights
 
 - **Vectorized engine & minimal RAM** — Parallel columnar block execution with strict memory budgets and [automatic disk spilling](https://coordinatordb.com/docs/operations/performance/out-of-memory) keeps heavy analytical queries fast and OOM-free.
-- **Single binary, server or embedded** — One `coordinator-db` executable for server, [CLI](https://coordinatordb.com/docs/clients/cli/overview), [HTTP API](https://coordinatordb.com/docs/server/http-api), [native TCP/TLS](https://coordinatordb.com/docs/server/protocol), and [Browser Playground](https://coordinatordb.com/docs/server/playground), or run in-process via the [embedded Rust API](https://coordinatordb.com/docs/clients/rust).
+- **Single binary** — One `coordinator-db` executable for server, [CLI](https://coordinatordb.com/docs/clients/cli/overview), [HTTP API](https://coordinatordb.com/docs/server/http-api), [native TCP/TLS](https://coordinatordb.com/docs/server/protocol), and [Browser Playground](https://coordinatordb.com/docs/server/playground).
 - **Analytics, full-text & vector search in one SQL query** — [`MergeColumns`](https://coordinatordb.com/docs/sql/table-engines) and `Memory` engines with skipping indexes (`minmax`, `set`, Bloom), native **BM25 full-text search** (`bm25()`), **HNSW vector search** (`Float16`, `QBit`), and [hybrid search](https://coordinatordb.com/docs/guides/vector-search/hybrid-search) (`rrf_score()`).
 - **Cloud-tiered & direct file queries** — Store cold partitions on **AWS S3, Cloudflare R2, or S3-compatible storage** ([Disks & Storage Policies](https://coordinatordb.com/docs/operations/storage/disks-and-policies)), and query or export Parquet, Arrow IPC, CSV, TSV, JSON Lines, Protobuf, MessagePack, and NumPy directly via `file()`, `url()`, `s3()`, and `r2()` ([Import & Export](https://coordinatordb.com/docs/data/overview)).
 - **Horizontal clustering & ACID transactions** — Sharded, replicated clusters with an embedded **Raft metastore** and distributed queries ([Cluster & High Availability](https://coordinatordb.com/docs/cluster/overview)), MVCC Snapshot Isolation transactions, RBAC, native TLS, and [offline backup & PITR](https://coordinatordb.com/docs/operations/storage/backup-and-restore).
