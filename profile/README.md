@@ -60,22 +60,37 @@ Source code and runner for the benchmark [here](https://github.com/coordinatordb
 
 ## Quick Start
 
-Install via [Homebrew](https://github.com/coordinatordb/homebrew-tap) or download the single `coordinator-db` binary (macOS & Linux):
+Install via [Homebrew](https://github.com/coordinatordb/homebrew-tap), download the single `coordinator-db` binary (macOS & Linux), or run the official multi-arch Docker image (Linux, macOS & [Windows](https://coordinatordb.com/docs/get-started/installation/windows)):
 
 ```bash
-# Homebrew
+# Homebrew (macOS & Linux)
 brew install coordinatordb/tap/coordinatordb
 coordinator-db serve --path ./my-db
 
-# Or single binary
+# Single binary (macOS & Linux)
 curl -fsSL https://coordinatordb.com/install | bash
 ./coordinator-db serve --path ./my-db
+
+# Docker (Docker Hub or ghcr.io/coordinatordb/coordinatordb:latest)
+docker run -d -p 127.0.0.1:24700:24700 -v coordinatordb-data:/var/lib/coordinatordb coordinatordb/coordinatordb:latest
 ```
 
 Query files or tables right away:
 
 ```sql
 SELECT * FROM file('exports/orders_2026_*.parquet') LIMIT 10;
+```
+
+### AI Coding Agents (Skills & Docs MCP)
+
+Equip Claude Code, Cursor, Codex, or Copilot with official [Agent Skills](https://github.com/coordinatordb/agent-skills) and live documentation search via our read-only [MCP Server](https://coordinatordb.com/docs/ai/coordinator-mcp-server):
+
+```bash
+# Install Agent Skills
+npx skills add coordinatordb/agent-skills
+
+# Connect Docs MCP (Claude Code — or use https://mcp.coordinatordb.com/mcp in Cursor/Codex/VS Code)
+claude mcp add --transport http coordinatordb-docs https://mcp.coordinatordb.com/mcp
 ```
 
 ## Repositories & Links
