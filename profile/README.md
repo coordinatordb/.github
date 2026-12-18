@@ -96,6 +96,7 @@ claude mcp add --transport http coordinatordb-docs https://mcp.coordinatordb.com
 ## Repositories & Links
 
 - **[coordinatordb/coordinatordb](https://github.com/coordinatordb/coordinatordb)** — Core columnar SQL database engine, server, CLI, and embedded Playground
+- **[coordinatordb/coordinatordb-jdbc](https://github.com/coordinatordb/coordinatordb-jdbc)** — Official zero-dependency JDBC 4.2 driver for Java 11+, DataGrip, DBeaver, and BI tools
 - **[coordinatordb/homebrew-tap](https://github.com/coordinatordb/homebrew-tap)** — Official Homebrew tap (`brew install coordinatordb/tap/coordinatordb`) for macOS & Linux
 - **[coordinatordb/agent-skills](https://github.com/coordinatordb/agent-skills)** — Official Agent Skills and plugins for Claude Code, Cursor, Codex, and Copilot
 - **[Documentation](https://coordinatordb.com/docs/overview)** — [Installation](https://coordinatordb.com/docs/get-started/installation) · [Quickstart](https://coordinatordb.com/docs/get-started/quickstart) · [SQL Reference](https://coordinatordb.com/docs/sql/introduction) · [Import & Export](https://coordinatordb.com/docs/data/overview) · [Operations](https://coordinatordb.com/docs/operations/overview)
