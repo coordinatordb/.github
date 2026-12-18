@@ -60,9 +60,14 @@ Source code and runner for the benchmark [here](https://github.com/coordinatordb
 
 ## Quick Start
 
-Download the single `coordinator-db` binary (macOS & Linux) and start a local server:
+Install via [Homebrew](https://github.com/coordinatordb/homebrew-tap) or download the single `coordinator-db` binary (macOS & Linux):
 
 ```bash
+# Homebrew
+brew install coordinatordb/tap/coordinatordb
+coordinator-db serve --path ./my-db
+
+# Or single binary
 curl -fsSL https://coordinatordb.com/install | bash
 ./coordinator-db serve --path ./my-db
 ```
@@ -76,5 +81,7 @@ SELECT * FROM file('exports/orders_2026_*.parquet') LIMIT 10;
 ## Repositories & Links
 
 - **[coordinatordb/coordinatordb](https://github.com/coordinatordb/coordinatordb)** — Core columnar SQL database engine, server, CLI, and embedded Playground
-- **[Documentation](https://coordinatordb.com/docs/overview)** — [Installation](https://coordinatordb.com/docs/installation) · [Quickstart](https://coordinatordb.com/docs/quickstart) · [SQL Reference](https://coordinatordb.com/docs/sql/introduction) · [Import & Export](https://coordinatordb.com/docs/data/overview) · [Operations](https://coordinatordb.com/docs/operations/overview)
+- **[coordinatordb/homebrew-tap](https://github.com/coordinatordb/homebrew-tap)** — Official Homebrew tap (`brew install coordinatordb/tap/coordinatordb`) for macOS & Linux
+- **[coordinatordb/agent-skills](https://github.com/coordinatordb/agent-skills)** — Official Agent Skills and plugins for Claude Code, Cursor, Codex, and Copilot
+- **[Documentation](https://coordinatordb.com/docs/overview)** — [Installation](https://coordinatordb.com/docs/get-started/installation) · [Quickstart](https://coordinatordb.com/docs/get-started/quickstart) · [SQL Reference](https://coordinatordb.com/docs/sql/introduction) · [Import & Export](https://coordinatordb.com/docs/data/overview) · [Operations](https://coordinatordb.com/docs/operations/overview)
 - **[Architecture](https://coordinatordb.com/docs/dev/architecture)** · **[Benchmarks](https://coordinatordb.com/docs/dev/benchmarks)** · **[Changelog](https://coordinatordb.com/docs/changelog)** · **[Website](https://coordinatordb.com)**
