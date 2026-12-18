@@ -60,19 +60,19 @@ Source code and runner for the benchmark [here](https://github.com/coordinatordb
 
 ## Quick Start
 
-Install via [Homebrew](https://github.com/coordinatordb/homebrew-tap), download the single `coordinator-db` binary (macOS & Linux), or run the official multi-arch Docker image (Linux, macOS & [Windows](https://coordinatordb.com/docs/get-started/installation/windows)):
+Download the single `coordinator-db` binary (macOS & Linux), run the official multi-arch Docker image (Linux, macOS & [Windows](https://coordinatordb.com/docs/get-started/installation/windows)), or install via [Homebrew](https://github.com/coordinatordb/homebrew-tap):
 
 ```bash
-# Homebrew (macOS & Linux)
-brew install coordinatordb/tap/coordinatordb
-coordinator-db serve --path ./my-db
-
 # Single binary (macOS & Linux)
 curl -fsSL https://coordinatordb.com/install | bash
 ./coordinator-db serve --path ./my-db
 
 # Docker (Docker Hub or ghcr.io/coordinatordb/coordinatordb:latest)
 docker run -d -p 127.0.0.1:24700:24700 -v coordinatordb-data:/var/lib/coordinatordb coordinatordb/coordinatordb:latest
+
+# Homebrew (macOS & Linux)
+brew install coordinatordb/tap/coordinatordb
+coordinator-db serve --path ./my-db
 ```
 
 Query files or tables right away:
