@@ -19,7 +19,7 @@
 
 ## Trillions of rows, one single file
 
-**CoordinatorDB** is a **high-performance columnar SQL database** written in Rust, engineered to store and query **trillions of records** with sub-millisecond lookups and minimal RAM on modest hardware.
+**CoordinatorDB** is a **columnar SQL database** written in Rust, engineered to store and query **trillions of records** with sub-millisecond lookups and minimal RAM on modest hardware.
 
 The entire database ships as **one executable file (`coordinator-db`)** — bundling the SQL engine, server, [native TCP](https://coordinatordb.com/docs/server/protocol) and [HTTP](https://coordinatordb.com/docs/server/http-api) APIs, [interactive CLI](https://coordinatordb.com/docs/clients/cli/overview), built-in [Browser Playground](https://coordinatordb.com/docs/server/playground), and offline [backup & PITR](https://coordinatordb.com/docs/operations/storage/backup-and-restore) tools.
 
@@ -96,10 +96,10 @@ claude mcp add --transport http coordinatordb-docs https://mcp.coordinatordb.com
 ## Repositories & Links
 
 - **[coordinatordb/coordinatordb](https://github.com/coordinatordb/coordinatordb)** — Core columnar SQL database engine, server, CLI, and embedded Playground
-- **[coordinatordb/coordinatordb-go](https://github.com/coordinatordb/coordinatordb-go)** — Zero-dependency Go 1.21+ native client and `database/sql` driver
-- **[coordinatordb/coordinatordb-js](https://github.com/coordinatordb/coordinatordb-js)** — Zero-dependency JavaScript & TypeScript client (`@coordinatordb/client`) for Node.js 18+, browsers, Workers, Bun, and Deno
+- **[coordinatordb/coordinatordb-go](https://github.com/coordinatordb/coordinatordb-go)** — Native Go 1.21+ client and `database/sql` driver (zero external dependencies)
+- **[coordinatordb/coordinatordb-js](https://github.com/coordinatordb/coordinatordb-js)** — JavaScript & TypeScript client (`@coordinatordb/client`) for Node.js 18+, browsers, Workers, Bun, and Deno
 - **[coordinatordb/coordinatordb-rs](https://github.com/coordinatordb/coordinatordb-rs)** — Async Rust client (`coordinatordb`) on Tokio, Hyper, and Rustls
-- **[coordinatordb/coordinatordb-jdbc](https://github.com/coordinatordb/coordinatordb-jdbc)** — Zero-dependency JDBC 4.2 driver for Java 11+, DataGrip, DBeaver, and BI tools
+- **[coordinatordb/coordinatordb-jdbc](https://github.com/coordinatordb/coordinatordb-jdbc)** — Single-JAR JDBC 4.2 driver for Java 11+, DataGrip, DBeaver, and BI tools
 - **[coordinatordb/homebrew-tap](https://github.com/coordinatordb/homebrew-tap)** — Homebrew tap (`brew install coordinatordb/tap/coordinatordb`) for macOS & Linux
 - **[coordinatordb/agent-skills](https://github.com/coordinatordb/agent-skills)** — Agent Skills and plugins for Claude Code, Cursor, Codex, and Copilot
 - **[Documentation](https://coordinatordb.com/docs/overview)** — [Installation](https://coordinatordb.com/docs/get-started/installation) · [Quickstart](https://coordinatordb.com/docs/get-started/quickstart) · [SQL Reference](https://coordinatordb.com/docs/sql/introduction) · [Import & Export](https://coordinatordb.com/docs/data/overview) · [Operations](https://coordinatordb.com/docs/operations/overview)
