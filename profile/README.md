@@ -83,7 +83,7 @@ SELECT * FROM file('exports/orders_2026_*.parquet') LIMIT 10;
 
 ### AI Coding Agents (Skills & Docs MCP)
 
-Equip Claude Code, Cursor, Codex, or Copilot with official [Agent Skills](https://github.com/coordinatordb/agent-skills) and live documentation search via our read-only [MCP Server](https://coordinatordb.com/docs/ai/coordinator-mcp-server):
+Equip Claude Code, Cursor, Codex, or Copilot with [Agent Skills](https://github.com/coordinatordb/agent-skills) and live documentation search via our read-only [MCP Server](https://coordinatordb.com/docs/ai/coordinator-mcp-server):
 
 ```bash
 # Install Agent Skills
@@ -96,11 +96,11 @@ claude mcp add --transport http coordinatordb-docs https://mcp.coordinatordb.com
 ## Repositories & Links
 
 - **[coordinatordb/coordinatordb](https://github.com/coordinatordb/coordinatordb)** — Core columnar SQL database engine, server, CLI, and embedded Playground
-- **[coordinatordb/coordinatordb-go](https://github.com/coordinatordb/coordinatordb-go)** — Official zero-dependency Go 1.21+ native client and `database/sql` driver
-- **[coordinatordb/coordinatordb-js](https://github.com/coordinatordb/coordinatordb-js)** — Official zero-dependency JavaScript & TypeScript client (`@coordinatordb/client`) for Node.js 18+, browsers, Workers, Bun, and Deno
-- **[coordinatordb/coordinatordb-rs](https://github.com/coordinatordb/coordinatordb-rs)** — Official async Rust client (`coordinatordb`) on Tokio, Hyper, and Rustls
-- **[coordinatordb/coordinatordb-jdbc](https://github.com/coordinatordb/coordinatordb-jdbc)** — Official zero-dependency JDBC 4.2 driver for Java 11+, DataGrip, DBeaver, and BI tools
-- **[coordinatordb/homebrew-tap](https://github.com/coordinatordb/homebrew-tap)** — Official Homebrew tap (`brew install coordinatordb/tap/coordinatordb`) for macOS & Linux
-- **[coordinatordb/agent-skills](https://github.com/coordinatordb/agent-skills)** — Official Agent Skills and plugins for Claude Code, Cursor, Codex, and Copilot
+- **[coordinatordb/coordinatordb-go](https://github.com/coordinatordb/coordinatordb-go)** — Zero-dependency Go 1.21+ native client and `database/sql` driver
+- **[coordinatordb/coordinatordb-js](https://github.com/coordinatordb/coordinatordb-js)** — Zero-dependency JavaScript & TypeScript client (`@coordinatordb/client`) for Node.js 18+, browsers, Workers, Bun, and Deno
+- **[coordinatordb/coordinatordb-rs](https://github.com/coordinatordb/coordinatordb-rs)** — Async Rust client (`coordinatordb`) on Tokio, Hyper, and Rustls
+- **[coordinatordb/coordinatordb-jdbc](https://github.com/coordinatordb/coordinatordb-jdbc)** — Zero-dependency JDBC 4.2 driver for Java 11+, DataGrip, DBeaver, and BI tools
+- **[coordinatordb/homebrew-tap](https://github.com/coordinatordb/homebrew-tap)** — Homebrew tap (`brew install coordinatordb/tap/coordinatordb`) for macOS & Linux
+- **[coordinatordb/agent-skills](https://github.com/coordinatordb/agent-skills)** — Agent Skills and plugins for Claude Code, Cursor, Codex, and Copilot
 - **[Documentation](https://coordinatordb.com/docs/overview)** — [Installation](https://coordinatordb.com/docs/get-started/installation) · [Quickstart](https://coordinatordb.com/docs/get-started/quickstart) · [SQL Reference](https://coordinatordb.com/docs/sql/introduction) · [Import & Export](https://coordinatordb.com/docs/data/overview) · [Operations](https://coordinatordb.com/docs/operations/overview)
 - **[Architecture](https://coordinatordb.com/docs/dev/architecture)** · **[Benchmarks](https://coordinatordb.com/docs/dev/benchmarks)** · **[Changelog](https://coordinatordb.com/docs/changelog)** · **[Website](https://coordinatordb.com)**
