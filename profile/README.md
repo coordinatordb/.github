@@ -60,7 +60,7 @@ Source code and runner for the benchmark [here](https://github.com/coordinatordb
 
 ## Quick Start
 
-Download the single `coordinator-db` binary (macOS & Linux), run the official multi-arch Docker image (Linux, macOS & [Windows](https://coordinatordb.com/docs/get-started/installation/windows)), or install via [Homebrew](https://github.com/coordinatordb/homebrew-tap):
+Download the single `coordinator-db` binary (macOS & Linux), run the multi-arch Docker image (Linux, macOS & [Windows](https://coordinatordb.com/docs/get-started/installation/windows)), deploy on [Kubernetes with Helm](https://github.com/coordinatordb/coordinatordb-helm), or install via [Homebrew](https://github.com/coordinatordb/homebrew-tap):
 
 ```bash
 # Single binary (macOS & Linux)
@@ -69,6 +69,9 @@ curl -fsSL https://coordinatordb.com/install | bash
 
 # Docker (Docker Hub or ghcr.io/coordinatordb/coordinatordb:latest)
 docker run -d -p 127.0.0.1:24700:24700 -v coordinatordb-data:/var/lib/coordinatordb coordinatordb/coordinatordb:latest
+
+# Kubernetes (Helm)
+helm install coordinatordb oci://ghcr.io/coordinatordb/charts/coordinatordb --namespace coordinatordb --create-namespace
 
 # Homebrew (macOS & Linux)
 brew install coordinatordb/tap/coordinatordb
@@ -100,6 +103,7 @@ claude mcp add --transport http coordinatordb-docs https://mcp.coordinatordb.com
 - **[coordinatordb/coordinatordb-js](https://github.com/coordinatordb/coordinatordb-js)** — JavaScript & TypeScript client (`@coordinatordb/client`) for Node.js 18+, browsers, Workers, Bun, and Deno
 - **[coordinatordb/coordinatordb-rs](https://github.com/coordinatordb/coordinatordb-rs)** — Async Rust client (`coordinatordb`) on Tokio, Hyper, and Rustls
 - **[coordinatordb/coordinatordb-jdbc](https://github.com/coordinatordb/coordinatordb-jdbc)** — Single-JAR JDBC 4.2 driver for Java 11+, DataGrip, DBeaver, and BI tools
+- **[coordinatordb/coordinatordb-helm](https://github.com/coordinatordb/coordinatordb-helm)** — Helm charts for deploying CoordinatorDB on Kubernetes (standalone & multi-shard Raft clusters)
 - **[coordinatordb/homebrew-tap](https://github.com/coordinatordb/homebrew-tap)** — Homebrew tap (`brew install coordinatordb/tap/coordinatordb`) for macOS & Linux
 - **[coordinatordb/agent-skills](https://github.com/coordinatordb/agent-skills)** — Agent Skills and plugins for Claude Code, Cursor, Codex, and Copilot
 - **[Documentation](https://coordinatordb.com/docs/overview)** — [Installation](https://coordinatordb.com/docs/get-started/installation) · [Quickstart](https://coordinatordb.com/docs/get-started/quickstart) · [SQL Reference](https://coordinatordb.com/docs/sql/introduction) · [Import & Export](https://coordinatordb.com/docs/data/overview) · [Operations](https://coordinatordb.com/docs/operations/overview)
