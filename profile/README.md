@@ -21,7 +21,7 @@
 
 **CoordinatorDB** is a **columnar SQL database** written in Rust, engineered to store and query **trillions of records** with sub-millisecond lookups and minimal RAM on modest hardware.
 
-The entire database ships as **one executable file (`coordinator-db`)** — bundling the SQL engine, server, [native TCP](https://coordinatordb.com/docs/server/protocol) and [HTTP](https://coordinatordb.com/docs/server/http-api) APIs, [interactive CLI](https://coordinatordb.com/docs/clients/cli/overview), built-in [Browser Playground](https://coordinatordb.com/docs/server/playground), and offline [backup & PITR](https://coordinatordb.com/docs/operations/storage/backup-and-restore) tools.
+The entire database ships as **one executable file (`coordinatordb`)** — bundling the SQL engine, server, [native TCP](https://coordinatordb.com/docs/server/protocol) and [HTTP](https://coordinatordb.com/docs/server/http-api) APIs, [interactive CLI](https://coordinatordb.com/docs/clients/cli/overview), built-in [Browser Playground](https://coordinatordb.com/docs/server/playground), and offline [backup & PITR](https://coordinatordb.com/docs/operations/storage/backup-and-restore) tools.
 
 ## Benchmarks
 
@@ -53,19 +53,19 @@ Source code and runner for the benchmark [here](https://github.com/coordinatordb
 ## Highlights
 
 - **Vectorized engine & minimal RAM** — Parallel columnar block execution with strict memory budgets and [automatic disk spilling](https://coordinatordb.com/docs/operations/performance/out-of-memory) keeps heavy analytical queries fast and OOM-free.
-- **Single binary** — One `coordinator-db` executable for server, [CLI](https://coordinatordb.com/docs/clients/cli/overview), [HTTP API](https://coordinatordb.com/docs/server/http-api), [native TCP/TLS](https://coordinatordb.com/docs/server/protocol), and [Browser Playground](https://coordinatordb.com/docs/server/playground).
+- **Single binary** — One `coordinatordb` executable for server, [CLI](https://coordinatordb.com/docs/clients/cli/overview), [HTTP API](https://coordinatordb.com/docs/server/http-api), [native TCP/TLS](https://coordinatordb.com/docs/server/protocol), and [Browser Playground](https://coordinatordb.com/docs/server/playground).
 - **Analytics, full-text & vector search in one SQL query** — [`MergeColumns`](https://coordinatordb.com/docs/sql/table-engines) and `Memory` engines with skipping indexes (`minmax`, `set`, Bloom), native **BM25 full-text search** (`bm25()`), **HNSW vector search** (`Float16`, `QBit`), and [hybrid search](https://coordinatordb.com/docs/guides/vector-search/hybrid-search) (`rrf_score()`).
 - **Cloud-tiered & direct file queries** — Store cold partitions on **AWS S3, Cloudflare R2, or S3-compatible storage** ([Disks & Storage Policies](https://coordinatordb.com/docs/operations/storage/disks-and-policies)), and query or export Parquet, Arrow IPC, CSV, TSV, JSON Lines, Protobuf, MessagePack, and NumPy directly via `file()`, `url()`, `s3()`, and `r2()` ([Import & Export](https://coordinatordb.com/docs/data/overview)).
 - **Horizontal clustering & ACID transactions** — Sharded, replicated clusters with an embedded **Raft metastore** and distributed queries ([Cluster & High Availability](https://coordinatordb.com/docs/cluster/overview)), MVCC Snapshot Isolation transactions, RBAC, native TLS, and [offline backup & PITR](https://coordinatordb.com/docs/operations/storage/backup-and-restore).
 
 ## Quick Start
 
-Download the single `coordinator-db` binary (macOS & Linux), run the multi-arch Docker image (Linux, macOS & [Windows](https://coordinatordb.com/docs/get-started/installation/windows)), deploy on [Kubernetes with Helm](https://github.com/coordinatordb/coordinatordb-helm), or install via [Homebrew](https://github.com/coordinatordb/homebrew-tap):
+Download the single `coordinatordb` binary (macOS & Linux), run the multi-arch Docker image (Linux, macOS & [Windows](https://coordinatordb.com/docs/get-started/installation/windows)), deploy on [Kubernetes with Helm](https://github.com/coordinatordb/coordinatordb-helm), or install via [Homebrew](https://github.com/coordinatordb/homebrew-tap):
 
 ```bash
 # Single binary (macOS & Linux)
 curl -fsSL https://coordinatordb.com/install | bash
-./coordinator-db serve --path ./my-db
+./coordinatordb serve --path ./my-db
 
 # Docker (Docker Hub or ghcr.io/coordinatordb/coordinatordb:latest)
 docker run -d -p 127.0.0.1:24700:24700 -v coordinatordb-data:/var/lib/coordinatordb coordinatordb/coordinatordb:latest
@@ -75,7 +75,7 @@ helm install coordinatordb oci://ghcr.io/coordinatordb/charts/coordinatordb --na
 
 # Homebrew (macOS & Linux)
 brew install coordinatordb/tap/coordinatordb
-coordinator-db serve --path ./my-db
+coordinatordb serve --path ./my-db
 ```
 
 Query files or tables right away:
